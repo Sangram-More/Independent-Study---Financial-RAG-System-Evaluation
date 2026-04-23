@@ -1,0 +1,40 @@
+# CPU-only torch (use https://pytorch.org/get-started/locally/ for GPU builds)
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+numpy<2.0
+
+# Vector database
+pinecone>=5.0.0
+
+# LangChain ecosystem
+langchain
+langchain-core
+langchain-community
+langchain-huggingface>=0.1.0
+langchain-pinecone
+langchain-groq
+langchain-openai
+langchain-experimental
+langchain-text-splitters
+
+# LangGraph (Self-RAG state machines)
+langgraph
+
+# LLM providers
+groq
+openai
+
+# Embeddings & ML
+sentence-transformers
+transformers
+tokenizers
+scikit-learn
+
+# PDF processing
+pdfplumber
+pymupdf
+
+# Utilities
+python-dotenv
+pandas
+tqdm

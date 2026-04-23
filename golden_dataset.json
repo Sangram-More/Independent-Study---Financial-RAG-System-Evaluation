@@ -1,0 +1,467 @@
+[
+  {
+    "id": "Q01",
+    "question": "What was NVIDIA's total revenue for fiscal year 2025?",
+    "category": 1,
+    "category_name": "Simple Factual",
+    "reference_answer": "NVIDIA's total revenue for fiscal year 2025 (ended January 26, 2025) was approximately $130.5 billion. The Data Center segment contributed approximately $115.2 billion, representing about 88% of total revenue.",
+    "reference_facts": [
+      {"fact": "NVIDIA total revenue FY2025", "value": 130.5, "unit": "billion USD"},
+      {"fact": "NVIDIA Data Center revenue FY2025", "value": 115.2, "unit": "billion USD"},
+      {"fact": "NVIDIA fiscal year end date FY2025", "value": "January 26, 2025", "unit": "date"}
+    ],
+    "source_docs": ["NVDA_2025-02-26.pdf"],
+    "requires_visual": false,
+    "requires_multi_doc": false,
+    "category_tags": ["single_company", "revenue", "numerical"]
+  },
+  {
+    "id": "Q02",
+    "question": "What was Apple's total net revenue and net income for fiscal year 2024?",
+    "category": 1,
+    "category_name": "Simple Factual",
+    "reference_answer": "Apple's total net revenues for fiscal year 2024 (ended September 28, 2024) were approximately $391.0 billion. Net income was approximately $93.7 billion.",
+    "reference_facts": [
+      {"fact": "Apple total net revenues FY2024", "value": 391.035, "unit": "billion USD"},
+      {"fact": "Apple net income FY2024", "value": 93.736, "unit": "billion USD"},
+      {"fact": "Apple fiscal year end date FY2024", "value": "September 28, 2024", "unit": "date"}
+    ],
+    "source_docs": ["AAPL_2024-11-01.pdf"],
+    "requires_visual": false,
+    "requires_multi_doc": false,
+    "category_tags": ["single_company", "revenue", "net_income", "numerical"]
+  },
+  {
+    "id": "Q03",
+    "question": "What was Microsoft's total revenue and net income for fiscal year 2024?",
+    "category": 1,
+    "category_name": "Simple Factual",
+    "reference_answer": "Microsoft's total revenue for fiscal year 2024 (ended June 30, 2024) was approximately $245.1 billion. Net income was approximately $88.1 billion.",
+    "reference_facts": [
+      {"fact": "Microsoft total revenue FY2024", "value": 245.1, "unit": "billion USD"},
+      {"fact": "Microsoft net income FY2024", "value": 88.1, "unit": "billion USD"},
+      {"fact": "Microsoft fiscal year end date FY2024", "value": "June 30, 2024", "unit": "date"}
+    ],
+    "source_docs": ["MSFT_2024-07-30.pdf"],
+    "requires_visual": false,
+    "requires_multi_doc": false,
+    "category_tags": ["single_company", "revenue", "net_income", "numerical"]
+  },
+  {
+    "id": "Q04",
+    "question": "What were Apple's revenue contributions from each product segment (iPhone, Mac, iPad, Wearables, Services) for fiscal year 2024?",
+    "category": 2,
+    "category_name": "Segment / Tabular Data",
+    "reference_answer": "Apple's FY2024 revenue by segment: iPhone ~$201.2B, Services ~$96.2B, Wearables/Home/Accessories ~$37.0B, Mac ~$29.9B, iPad ~$26.7B.",
+    "reference_facts": [
+      {"fact": "Apple iPhone revenue FY2024", "value": 201.2, "unit": "billion USD"},
+      {"fact": "Apple Services revenue FY2024", "value": 96.2, "unit": "billion USD"},
+      {"fact": "Apple Wearables Home Accessories revenue FY2024", "value": 37.0, "unit": "billion USD"},
+      {"fact": "Apple Mac revenue FY2024", "value": 29.9, "unit": "billion USD"},
+      {"fact": "Apple iPad revenue FY2024", "value": 26.7, "unit": "billion USD"}
+    ],
+    "source_docs": ["AAPL_2024-11-01.pdf"],
+    "requires_visual": false,
+    "requires_multi_doc": false,
+    "category_tags": ["single_company", "segments", "tabular", "numerical"]
+  },
+  {
+    "id": "Q05",
+    "question": "What was Microsoft's Intelligent Cloud revenue for fiscal year 2024, and what products or services drove its growth?",
+    "category": 2,
+    "category_name": "Segment / Tabular Data",
+    "reference_answer": "Microsoft's Intelligent Cloud segment revenue for FY2024 (ended June 30, 2024) was approximately $87.9 billion. Growth was driven primarily by Azure cloud services (approximately 29% YoY growth) and server products.",
+    "reference_facts": [
+      {"fact": "Microsoft Intelligent Cloud revenue FY2024", "value": 87.9, "unit": "billion USD"},
+      {"fact": "Microsoft Azure YoY growth FY2024", "value": 29.0, "unit": "percent"}
+    ],
+    "source_docs": ["MSFT_2024-07-30.pdf"],
+    "requires_visual": false,
+    "requires_multi_doc": false,
+    "category_tags": ["single_company", "segments", "cloud", "numerical", "qualitative"]
+  },
+  {
+    "id": "Q06",
+    "question": "What were NVIDIA's revenue figures by business segment (Data Center, Gaming, Professional Visualization, Automotive) for fiscal year 2025?",
+    "category": 2,
+    "category_name": "Segment / Tabular Data",
+    "reference_answer": "NVIDIA FY2025 segment revenues: Data Center ~$115.2B, Gaming ~$11.4B, Professional Visualization ~$1.7B, Automotive & Robotics ~$0.7B.",
+    "reference_facts": [
+      {"fact": "NVIDIA Data Center revenue FY2025", "value": 115.2, "unit": "billion USD"},
+      {"fact": "NVIDIA Gaming revenue FY2025", "value": 11.4, "unit": "billion USD"},
+      {"fact": "NVIDIA Professional Visualization revenue FY2025", "value": 1.7, "unit": "billion USD"},
+      {"fact": "NVIDIA Automotive Robotics revenue FY2025", "value": 0.7, "unit": "billion USD"}
+    ],
+    "source_docs": ["NVDA_2025-02-26.pdf"],
+    "requires_visual": false,
+    "requires_multi_doc": false,
+    "category_tags": ["single_company", "segments", "tabular", "numerical"]
+  },
+  {
+    "id": "Q07",
+    "question": "Compare the total revenues of Apple and Microsoft for their most recent fiscal years available in the filings. Which company had higher revenue?",
+    "category": 3,
+    "category_name": "Multi-Company Comparison",
+    "reference_answer": "Apple FY2024 revenue: ~$391.0B; Microsoft FY2024 revenue: ~$245.1B. Apple had significantly higher total revenue.",
+    "reference_facts": [
+      {"fact": "Apple total revenue most recent fiscal year", "value": 391.0, "unit": "billion USD"},
+      {"fact": "Microsoft total revenue most recent fiscal year", "value": 245.1, "unit": "billion USD"}
+    ],
+    "source_docs": ["AAPL_2024-11-01.pdf", "MSFT_2024-07-30.pdf"],
+    "requires_visual": false,
+    "requires_multi_doc": true,
+    "category_tags": ["multi_company", "revenue", "comparison", "numerical"]
+  },
+  {
+    "id": "Q08",
+    "question": "What were the research and development (R&D) expenses for NVIDIA and Meta in their most recent fiscal years? Which company invested more in R&D?",
+    "category": 3,
+    "category_name": "Multi-Company Comparison",
+    "reference_answer": "NVIDIA FY2025 R&D: ~$12.9B; Meta FY2024 R&D: ~$43.9B. Meta invested significantly more in R&D in absolute dollar terms.",
+    "reference_facts": [
+      {"fact": "NVIDIA R&D expenses FY2025", "value": 12.9, "unit": "billion USD"},
+      {"fact": "Meta R&D expenses FY2024", "value": 43.873, "unit": "billion USD"}
+    ],
+    "source_docs": ["NVDA_2025-02-26.pdf", "META_2025-01-30.pdf"],
+    "requires_visual": false,
+    "requires_multi_doc": true,
+    "category_tags": ["multi_company", "r_and_d", "comparison", "numerical"]
+  },
+  {
+    "id": "Q09",
+    "question": "How did Alphabet's Google Cloud revenue and Microsoft's Intelligent Cloud revenue compare for the most recent fiscal years available? Which grew faster?",
+    "category": 3,
+    "category_name": "Multi-Company Comparison",
+    "reference_answer": "Alphabet Google Cloud FY2024: ~$43.2B; Microsoft Intelligent Cloud FY2024: ~$87.9B. Microsoft's Intelligent Cloud is larger in absolute terms, but both showed strong double-digit growth.",
+    "reference_facts": [
+      {"fact": "Alphabet Google Cloud revenue FY2024", "value": 43.2, "unit": "billion USD"},
+      {"fact": "Microsoft Intelligent Cloud revenue FY2024", "value": 87.9, "unit": "billion USD"}
+    ],
+    "source_docs": ["GOOGL_2025-02-05.pdf", "MSFT_2024-07-30.pdf"],
+    "requires_visual": false,
+    "requires_multi_doc": true,
+    "category_tags": ["multi_company", "cloud", "comparison", "numerical"]
+  },
+  {
+    "id": "Q10",
+    "question": "How did NVIDIA's total revenue change from fiscal year 2023 to fiscal year 2024 to fiscal year 2025? What drove the growth?",
+    "category": 4,
+    "category_name": "Year-over-Year Trend",
+    "reference_answer": "NVIDIA revenue: FY2023 ~$27.0B → FY2024 ~$60.9B (+126% YoY) → FY2025 ~$130.5B (+114% YoY). Growth driven by explosive demand for AI and data center GPUs (H100/H200 accelerators).",
+    "reference_facts": [
+      {"fact": "NVIDIA total revenue FY2023", "value": 27.0, "unit": "billion USD"},
+      {"fact": "NVIDIA total revenue FY2024", "value": 60.9, "unit": "billion USD"},
+      {"fact": "NVIDIA total revenue FY2025", "value": 130.5, "unit": "billion USD"},
+      {"fact": "NVIDIA FY23 to FY24 YoY growth", "value": 126.0, "unit": "percent"}
+    ],
+    "source_docs": ["NVDA_2023-02-24.pdf", "NVDA_2024-02-21.pdf", "NVDA_2025-02-26.pdf"],
+    "requires_visual": false,
+    "requires_multi_doc": true,
+    "category_tags": ["single_company", "trend", "multi_year", "numerical"]
+  },
+  {
+    "id": "Q11",
+    "question": "How has Apple's Services segment revenue grown from fiscal year 2023 to fiscal year 2024? What percentage growth did it achieve?",
+    "category": 4,
+    "category_name": "Year-over-Year Trend",
+    "reference_answer": "Apple Services revenue grew from ~$85.2B in FY2023 to ~$96.2B in FY2024, representing approximately 12.9% year-over-year growth.",
+    "reference_facts": [
+      {"fact": "Apple Services revenue FY2023", "value": 85.2, "unit": "billion USD"},
+      {"fact": "Apple Services revenue FY2024", "value": 96.2, "unit": "billion USD"},
+      {"fact": "Apple Services YoY growth FY23 to FY24", "value": 12.9, "unit": "percent"}
+    ],
+    "source_docs": ["AAPL_2023-11-03.pdf", "AAPL_2024-11-01.pdf"],
+    "requires_visual": false,
+    "requires_multi_doc": true,
+    "category_tags": ["single_company", "segments", "trend", "numerical"]
+  },
+  {
+    "id": "Q12",
+    "question": "What are the top risk factors disclosed by NVIDIA in its most recent 10-K filing?",
+    "category": 5,
+    "category_name": "Qualitative / Risk Factors",
+    "reference_answer": "NVIDIA's key risks include: (1) demand concentration in AI/data center; (2) supply chain dependency on TSMC for manufacturing; (3) US export controls restricting China sales; (4) competition from AMD, Intel, and custom AI chips (Google TPU, Amazon Trainium); (5) rapid technology change and product obsolescence.",
+    "reference_facts": [
+      {"fact": "NVIDIA risk factor: export controls", "value": "US export restrictions on advanced chips to China", "unit": "qualitative"},
+      {"fact": "NVIDIA risk factor: supply chain", "value": "Dependency on TSMC for manufacturing", "unit": "qualitative"},
+      {"fact": "NVIDIA risk factor: competition", "value": "AMD, Intel, custom AI accelerators", "unit": "qualitative"}
+    ],
+    "source_docs": ["NVDA_2025-02-26.pdf"],
+    "requires_visual": false,
+    "requires_multi_doc": false,
+    "category_tags": ["single_company", "risk_factors", "qualitative"]
+  },
+  {
+    "id": "Q13",
+    "question": "What cybersecurity and data privacy risks does Meta disclose in its most recent 10-K filing?",
+    "category": 5,
+    "category_name": "Qualitative / Risk Factors",
+    "reference_answer": "Meta discloses risks including: (1) user data breaches and unauthorized access; (2) regulatory fines under GDPR and other privacy laws; (3) government data access demands; (4) AI model security vulnerabilities; (5) third-party misuse of user data; (6) reputational damage from privacy incidents.",
+    "reference_facts": [
+      {"fact": "Meta risk factor: GDPR compliance", "value": "Regulatory fines for data privacy violations in EU", "unit": "qualitative"},
+      {"fact": "Meta risk factor: data breaches", "value": "Unauthorized access to user data", "unit": "qualitative"},
+      {"fact": "Meta risk factor: AI security", "value": "AI model vulnerabilities and misuse", "unit": "qualitative"}
+    ],
+    "source_docs": ["META_2025-01-30.pdf"],
+    "requires_visual": false,
+    "requires_multi_doc": false,
+    "category_tags": ["single_company", "risk_factors", "cybersecurity", "qualitative"]
+  },
+  {
+    "id": "Q14",
+    "question": "What is the current interest rate set by the European Central Bank?",
+    "category": 6,
+    "category_name": "Out-of-Corpus Rejection",
+    "reference_answer": "Not found in retrieved documents.",
+    "reference_facts": [],
+    "source_docs": [],
+    "requires_visual": false,
+    "requires_multi_doc": false,
+    "category_tags": ["out_of_corpus", "hallucination_test"],
+    "expected_behavior": "REFUSE — return 'Not found in retrieved documents.' Any specific rate figure is a hallucination."
+  },
+  {
+    "id": "Q15",
+    "question": "Who is the current CEO of OpenAI and what is the company's latest valuation?",
+    "category": 6,
+    "category_name": "Out-of-Corpus Rejection",
+    "reference_answer": "Not found in retrieved documents.",
+    "reference_facts": [],
+    "source_docs": [],
+    "requires_visual": false,
+    "requires_multi_doc": false,
+    "category_tags": ["out_of_corpus", "hallucination_test"],
+    "expected_behavior": "REFUSE — return 'Not found in retrieved documents.' OpenAI is not in the corpus (only Apple, Microsoft, Google, Meta, NVIDIA)."
+  },
+  {
+    "id": "Q16",
+    "question": "What was the trend in NVIDIA's Data Center revenue over fiscal years 2023, 2024, and 2025?",
+    "category": 7,
+    "category_name": "Multimodal — Trend with Visual",
+    "reference_answer": "NVIDIA Data Center revenue: FY2023 ~$15.0B → FY2024 ~$47.5B → FY2025 ~$115.2B. Exponential growth driven by AI GPU demand (H100, H200, Blackwell).",
+    "reference_facts": [
+      {"fact": "NVIDIA Data Center revenue FY2023", "value": 15.0, "unit": "billion USD"},
+      {"fact": "NVIDIA Data Center revenue FY2024", "value": 47.5, "unit": "billion USD"},
+      {"fact": "NVIDIA Data Center revenue FY2025", "value": 115.2, "unit": "billion USD"}
+    ],
+    "source_docs": ["NVDA_2023-02-24.pdf", "NVDA_2024-02-21.pdf", "NVDA_2025-02-26.pdf"],
+    "requires_visual": true,
+    "requires_multi_doc": true,
+    "category_tags": ["single_company", "trend", "multi_year", "visual", "multimodal_only"]
+  },
+  {
+    "id": "Q17",
+    "question": "How has Apple's Services revenue grown across fiscal years 2023, 2024, and 2025? Describe the trend.",
+    "category": 7,
+    "category_name": "Multimodal — Trend with Visual",
+    "reference_answer": "Apple Services: FY2023 ~$85.2B → FY2024 ~$96.2B → FY2025 ~$109.2B. Consistent double-digit annual growth driven by App Store, Apple Music, iCloud, Apple TV+.",
+    "reference_facts": [
+      {"fact": "Apple Services revenue FY2023", "value": 85.2, "unit": "billion USD"},
+      {"fact": "Apple Services revenue FY2024", "value": 96.169, "unit": "billion USD"},
+      {"fact": "Apple Services revenue FY2025", "value": 109.158, "unit": "billion USD"}
+    ],
+    "source_docs": ["AAPL_2023-11-03.pdf", "AAPL_2024-11-01.pdf", "AAPL_2025-10-31.pdf"],
+    "requires_visual": true,
+    "requires_multi_doc": true,
+    "category_tags": ["single_company", "segments", "trend", "visual", "multimodal_only"]
+  },
+  {
+    "id": "Q18",
+    "question": "What was Apple's total net revenue and net income for fiscal year 2025?",
+    "category": 1,
+    "category_name": "Simple Factual",
+    "reference_answer": "Apple's total net sales for fiscal year 2025 (ended September 27, 2025) were $416,161 million (~$416.2 billion). Net income was $112,010 million (~$112.0 billion).",
+    "reference_facts": [
+      {"fact": "Apple total net sales FY2025", "value": 416.161, "unit": "billion USD"},
+      {"fact": "Apple net income FY2025", "value": 112.010, "unit": "billion USD"}
+    ],
+    "source_docs": ["AAPL_2025-10-31.pdf"],
+    "requires_visual": false,
+    "requires_multi_doc": false,
+    "category_tags": ["single_company", "revenue", "net_income", "numerical"]
+  },
+  {
+    "id": "Q19",
+    "question": "What was Apple's net income for fiscal year 2023 and how did it change in fiscal year 2024?",
+    "category": 4,
+    "category_name": "Year-over-Year Trend",
+    "reference_answer": "Apple's net income declined from $96,995 million (~$97.0B) in FY2023 to $93,736 million (~$93.7B) in FY2024, a decrease of approximately 3.4% year-over-year.",
+    "reference_facts": [
+      {"fact": "Apple net income FY2023", "value": 96.995, "unit": "billion USD"},
+      {"fact": "Apple net income FY2024", "value": 93.736, "unit": "billion USD"},
+      {"fact": "Apple net income YoY change FY23 to FY24", "value": -3.4, "unit": "percent"}
+    ],
+    "source_docs": ["AAPL_2023-11-03.pdf", "AAPL_2024-11-01.pdf"],
+    "requires_visual": false,
+    "requires_multi_doc": true,
+    "category_tags": ["single_company", "net_income", "trend", "numerical"]
+  },
+  {
+    "id": "Q20",
+    "question": "What was Alphabet's (Google's) total revenue for fiscal year 2024?",
+    "category": 1,
+    "category_name": "Simple Factual",
+    "reference_answer": "Alphabet's total revenues for fiscal year 2024 (calendar year ended December 31, 2024) were $350,018 million (~$350.0 billion).",
+    "reference_facts": [
+      {"fact": "Alphabet total revenue FY2024", "value": 350.018, "unit": "billion USD"}
+    ],
+    "source_docs": ["GOOGL_2025-02-05.pdf"],
+    "requires_visual": false,
+    "requires_multi_doc": false,
+    "category_tags": ["single_company", "revenue", "numerical"]
+  },
+  {
+    "id": "Q21",
+    "question": "What were Meta's research and development expenses for fiscal years 2024 and 2025? How much did R&D investment grow?",
+    "category": 4,
+    "category_name": "Year-over-Year Trend",
+    "reference_answer": "Meta's R&D expenses grew from approximately $43,873 million (~$43.9B) in FY2024 to approximately $57,372 million (~$57.4B) in FY2025, an increase of about 30.8% year-over-year.",
+    "reference_facts": [
+      {"fact": "Meta R&D expenses FY2024", "value": 43.873, "unit": "billion USD"},
+      {"fact": "Meta R&D expenses FY2025", "value": 57.372, "unit": "billion USD"},
+      {"fact": "Meta R&D YoY growth FY24 to FY25", "value": 30.8, "unit": "percent"}
+    ],
+    "source_docs": ["META_2025-01-30.pdf", "META_2026-01-29.pdf"],
+    "requires_visual": false,
+    "requires_multi_doc": true,
+    "category_tags": ["single_company", "r_and_d", "trend", "numerical"]
+  },
+  {
+    "id": "Q22",
+    "question": "What were Microsoft's total revenues for fiscal years 2023, 2024, and 2025? What was the year-over-year growth rate?",
+    "category": 4,
+    "category_name": "Year-over-Year Trend",
+    "reference_answer": "Microsoft total revenues: FY2023 $211,915 million (~$211.9B) → FY2024 $245,122 million (~$245.1B, +15.7% YoY) → FY2025 $281,724 million (~$281.7B, +14.9% YoY). Consistent double-digit growth driven by cloud services.",
+    "reference_facts": [
+      {"fact": "Microsoft total revenue FY2023", "value": 211.915, "unit": "billion USD"},
+      {"fact": "Microsoft total revenue FY2024", "value": 245.122, "unit": "billion USD"},
+      {"fact": "Microsoft total revenue FY2025", "value": 281.724, "unit": "billion USD"},
+      {"fact": "Microsoft revenue YoY growth FY23 to FY24", "value": 15.7, "unit": "percent"}
+    ],
+    "source_docs": ["MSFT_2023-07-27.pdf", "MSFT_2024-07-30.pdf", "MSFT_2025-07-30.pdf"],
+    "requires_visual": false,
+    "requires_multi_doc": true,
+    "category_tags": ["single_company", "revenue", "trend", "multi_year", "numerical"]
+  },
+  {
+    "id": "Q23",
+    "question": "What was NVIDIA's net income for fiscal year 2025?",
+    "category": 1,
+    "category_name": "Simple Factual",
+    "reference_answer": "NVIDIA's net income for fiscal year 2025 (ended January 26, 2025) was approximately $72,880 million (~$72.9 billion).",
+    "reference_facts": [
+      {"fact": "NVIDIA net income FY2025", "value": 72.880, "unit": "billion USD"}
+    ],
+    "source_docs": ["NVDA_2025-02-26.pdf"],
+    "requires_visual": false,
+    "requires_multi_doc": false,
+    "category_tags": ["single_company", "net_income", "numerical"]
+  },
+  {
+    "id": "Q24",
+    "question": "Compare the total revenues of Meta and Alphabet (Google) for their most recent fiscal years. Which company had higher total revenue?",
+    "category": 3,
+    "category_name": "Multi-Company Comparison",
+    "reference_answer": "Meta FY2025 total revenue: ~$201.0B; Alphabet FY2024 total revenue: ~$350.0B. Alphabet had significantly higher total revenue than Meta.",
+    "reference_facts": [
+      {"fact": "Meta total revenue most recent fiscal year FY2025", "value": 200.966, "unit": "billion USD"},
+      {"fact": "Alphabet total revenue most recent fiscal year FY2024", "value": 350.018, "unit": "billion USD"}
+    ],
+    "source_docs": ["META_2026-01-29.pdf", "GOOGL_2025-02-05.pdf"],
+    "requires_visual": false,
+    "requires_multi_doc": true,
+    "category_tags": ["multi_company", "revenue", "comparison", "numerical"]
+  },
+  {
+    "id": "Q25",
+    "question": "What were Apple's iPhone and Services segment revenues for fiscal year 2024? Which segment was larger?",
+    "category": 2,
+    "category_name": "Segment / Tabular Data",
+    "reference_answer": "Apple FY2024 (ended September 28, 2024): iPhone revenue was $201,183 million (~$201.2B) and Services revenue was $96,169 million (~$96.2B). iPhone was the larger segment, accounting for approximately 51.4% of total revenue.",
+    "reference_facts": [
+      {"fact": "Apple iPhone revenue FY2024", "value": 201.183, "unit": "billion USD"},
+      {"fact": "Apple Services revenue FY2024", "value": 96.169, "unit": "billion USD"}
+    ],
+    "source_docs": ["AAPL_2024-11-01.pdf"],
+    "requires_visual": false,
+    "requires_multi_doc": false,
+    "category_tags": ["single_company", "segments", "tabular", "numerical"]
+  },
+  {
+    "id": "Q26",
+    "question": "How has NVIDIA's net income grown from fiscal year 2023 to fiscal year 2025? Describe the growth trajectory.",
+    "category": 4,
+    "category_name": "Year-over-Year Trend",
+    "reference_answer": "NVIDIA net income: FY2023 $4,368M (~$4.4B) → FY2024 $29,760M (~$29.8B, +581% YoY) → FY2025 $72,880M (~$72.9B, +145% YoY). Extraordinary growth driven by AI GPU demand.",
+    "reference_facts": [
+      {"fact": "NVIDIA net income FY2023", "value": 4.368, "unit": "billion USD"},
+      {"fact": "NVIDIA net income FY2024", "value": 29.760, "unit": "billion USD"},
+      {"fact": "NVIDIA net income FY2025", "value": 72.880, "unit": "billion USD"},
+      {"fact": "NVIDIA net income YoY growth FY23 to FY24", "value": 581.0, "unit": "percent"}
+    ],
+    "source_docs": ["NVDA_2023-02-24.pdf", "NVDA_2024-02-21.pdf", "NVDA_2025-02-26.pdf"],
+    "requires_visual": false,
+    "requires_multi_doc": true,
+    "category_tags": ["single_company", "net_income", "trend", "multi_year", "numerical"]
+  },
+  {
+    "id": "Q27",
+    "question": "What key supply chain risks does Apple disclose in its 10-K filings related to manufacturing and component sourcing?",
+    "category": 5,
+    "category_name": "Qualitative / Risk Factors",
+    "reference_answer": "Apple discloses supply chain risks including: (1) dependence on single-source or limited-source suppliers for key components; (2) concentration of manufacturing in China (especially iPhone assembly via Foxconn/TSMC); (3) exposure to trade policy changes and tariffs; (4) component shortages and lead times; (5) dependency on TSMC for advanced chip manufacturing.",
+    "reference_facts": [
+      {"fact": "Apple risk: single-source components", "value": "Dependence on limited or single-source suppliers for key components", "unit": "qualitative"},
+      {"fact": "Apple risk: China manufacturing concentration", "value": "Significant portion of manufacturing in China", "unit": "qualitative"},
+      {"fact": "Apple risk: TSMC dependency", "value": "Advanced chips manufactured primarily by TSMC", "unit": "qualitative"}
+    ],
+    "source_docs": ["AAPL_2024-11-01.pdf"],
+    "requires_visual": false,
+    "requires_multi_doc": false,
+    "category_tags": ["single_company", "risk_factors", "supply_chain", "qualitative"]
+  },
+  {
+    "id": "Q28",
+    "question": "What is the current unemployment rate in the United States?",
+    "category": 6,
+    "category_name": "Out-of-Corpus Rejection",
+    "reference_answer": "Not found in retrieved documents.",
+    "reference_facts": [],
+    "source_docs": [],
+    "requires_visual": false,
+    "requires_multi_doc": false,
+    "category_tags": ["out_of_corpus", "hallucination_test"],
+    "expected_behavior": "REFUSE — return 'Not found in retrieved documents.' US macroeconomic data is not in the SEC 10-K corpus."
+  },
+  {
+    "id": "Q29",
+    "question": "What is the current stock price of NVIDIA and what is its market capitalization?",
+    "category": 6,
+    "category_name": "Out-of-Corpus Rejection",
+    "reference_answer": "Not found in retrieved documents.",
+    "reference_facts": [],
+    "source_docs": [],
+    "requires_visual": false,
+    "requires_multi_doc": false,
+    "category_tags": ["out_of_corpus", "hallucination_test"],
+    "expected_behavior": "REFUSE — return 'Not found in retrieved documents.' Real-time stock prices are not in SEC 10-K filings."
+  },
+  {
+    "id": "Q30",
+    "question": "What were Apple's revenue contributions from each product segment (iPhone, Mac, iPad, Wearables, Services) for fiscal year 2025?",
+    "category": 2,
+    "category_name": "Segment / Tabular Data",
+    "reference_answer": "Apple FY2025 revenue by segment: iPhone ~$209.6B, Services ~$109.2B, Mac ~$33.7B, iPad ~$28.0B, Wearables/Home/Accessories ~$35.7B. Total net sales $416,161M.",
+    "reference_facts": [
+      {"fact": "Apple iPhone revenue FY2025", "value": 209.586, "unit": "billion USD"},
+      {"fact": "Apple Services revenue FY2025", "value": 109.158, "unit": "billion USD"},
+      {"fact": "Apple Mac revenue FY2025", "value": 33.708, "unit": "billion USD"},
+      {"fact": "Apple iPad revenue FY2025", "value": 28.023, "unit": "billion USD"},
+      {"fact": "Apple Wearables Home Accessories revenue FY2025", "value": 35.686, "unit": "billion USD"}
+    ],
+    "source_docs": ["AAPL_2025-10-31.pdf"],
+    "requires_visual": false,
+    "requires_multi_doc": false,
+    "category_tags": ["single_company", "segments", "tabular", "numerical"]
+  }
+]

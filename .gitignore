@@ -1,0 +1,51 @@
+# ── Environment & Secrets ─────────────────────────────────────────────────────
+.env
+.env.*
+*.env
+
+# ── Python virtual environment ────────────────────────────────────────────────
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Jupyter Notebook checkpoints & outputs ────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── PDF source files (large binary files — store separately) ──────────────────
+PDF/
+
+# ── Evaluation outputs (auto-generated, can be re-run) ────────────────────────
+evaluation_results.csv
+
+# ── Claude Code internal files ────────────────────────────────────────────────
+.claude/
+
+# ── Obsidian vault settings ───────────────────────────────────────────────────
+.obsidian/
+
+# ── LLM wiki / external docs ─────────────────────────────────────────────────
+llm-wiki/
+
+# ── OS generated files ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Project-specific private files ───────────────────────────────────────────
+CLAUDE.md
+FinRAG_Report.md
+setup_venv.bat
+
+# ── IDE files ─────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
